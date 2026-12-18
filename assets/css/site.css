@@ -228,7 +228,7 @@ section{scroll-margin-top:70px}
 .ilet__kart a:hover{color:var(--filiz)}
 
 /* ---------- Alt bilgi ---------- */
-.ftr{background:#0a150f;padding:56px 0 32px}
+.ftr{background:#0a150f;padding:56px 0 22px}
 .ftr__in{display:grid;grid-template-columns:1fr auto;gap:28px 40px}
 .ftr__marka p{margin-top:14px;color:var(--tas-2);font-size:15px}
 .ftr__nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-self:center}
@@ -237,9 +237,10 @@ section{scroll-margin-top:70px}
 .ftr__alt{grid-column:1/-1;padding-top:24px;border-top:1px solid rgba(237,240,230,.1);font-size:13px;color:#8e9c8c}
 
 /* Algow imzası (kanonik: erkec.com.tr) */
-.algow-credit-wrap{width:100%;padding:15px 16px 14px;text-align:center;line-height:1;background:#fff}
-.algow-credit{display:inline-flex;align-items:center;gap:9px;font:600 10px/1 system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#767676;text-decoration:none}
-.algow-credit:hover{color:#262626}
+/* Koyu temada şerit beyaz değil: footer zeminiyle aynı tonda, footer'ın devamı gibi */
+.algow-credit-wrap{width:100%;padding:4px 16px 30px;text-align:center;line-height:1;background:#0a150f}
+.algow-credit{display:inline-flex;align-items:center;gap:9px;font:600 10px/1 system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#8e9c8c;text-decoration:none;opacity:.9;transition:color .25s,opacity .25s}
+.algow-credit:hover{color:var(--tas);opacity:1}
 .algow-credit img{display:block;width:auto;height:15px}
 
 /* Mobil hızlı iletişim */
@@ -292,7 +293,7 @@ section{scroll-margin-top:70px}
   .mbar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;font-weight:600;text-decoration:none}
   .mbar a:first-child{background:var(--filiz);color:#10220f}
   .mbar a:last-child{border:1.5px solid rgba(237,240,230,.3)}
-  .algow-credit-wrap{padding-bottom:96px}
+  .algow-credit-wrap{padding-bottom:104px}
 }
 @media (max-width:480px){
   .adimlar{grid-template-columns:1fr}
