@@ -1,0 +1,9 @@
+# Kaynak dosyalar (eski site kopyası, Pexels orijinalleri) ve çalışma dosyaları depoya girmez
+kaynak/
+node_modules/
+.claude/
+.backups/
+CLAUDE.md
+AGENTS.md
+scratchpad/
+*.log
